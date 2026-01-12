@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>EasyCar - Location de voitures</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">EasyCar</div>
+    <nav class="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#vehicules">Véhicules</a>
+      <a href="#reservation">Réservation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil -->
+    <section id="accueil" class="section hero">
+      <div class="hero-content">
+        <h1>EasyCar</h1>
+        <p>Location de voitures simple, rapide et sécurisée.</p>
+        <a href="#reservation" class="btn-primary">Réserver maintenant</a>
+      </div>
+    </section>
+
+    <!-- Véhicules -->
+    <section id="vehicules" class="section">
+      <h2>Nos véhicules</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Citadine</h3>
+          <p>Idéale pour la ville, économique et compacte.</p>
+          <p class="price">À partir de 29€/jour</p>
+        </article>
+        <article class="card">
+          <h3>Berline</h3>
+          <p>Confort et espace pour vos trajets longue distance.</p>
+          <p class="price">À partir de 49€/jour</p>
+        </article>
+        <article class="card">
+          <h3>SUV</h3>
+          <p>Polyvalent, spacieux, parfait pour la famille.</p>
+          <p class="price">À partir de 69€/jour</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Réservation -->
+    <section id="reservation" class="section section-alt">
+      <h2>Réserver un véhicule</h2>
+      <form id="reservationForm" class="form">
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="type">Type de véhicule</label>
+          <select id="type" name="type" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="citadine">Citadine</option>
+            <option value="berline">Berline</option>
+            <option value="suv">SUV</option>
+          </select>
+        </div>
+
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="dateDebut">Date de début</label>
+            <input type="date" id="dateDebut" name="dateDebut" required />
+          </div>
+
+          <div class="form-group">
+            <label for="dateFin">Date de fin</label>
+            <input type="date" id="dateFin" name="dateFin" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary">Valider la réservation</button>
+        <p id="reservationMessage" class="form-message"></p>
+      </form>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Agence EasyCar</h3>
+          <p>123 Avenue de la Liberté<br />13000 Marseille</p>
+          <p>Tél : 04 00 00 00 00<br />Email : contact@easycar.fr</p>
+        </div>
+        <form id="contactForm" class="form">
+          <div class="form-group">
+            <label for="contactNom">Nom</label>
+            <input type="text" id="contactNom" name="contactNom" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="contactEmail" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-secondary">Envoyer</button>
+          <p id="contactMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 EasyCar - Agence de location de voitures</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
